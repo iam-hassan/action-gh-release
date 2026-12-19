@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@softprops](https://github.com/softprops) in [softprops/action-gh-release](https://github.com/softprops/action-gh-release).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 <div align="center">
   📦 :octocat:
 </div>
